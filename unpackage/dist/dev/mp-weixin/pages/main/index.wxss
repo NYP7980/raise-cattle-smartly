@@ -1,0 +1,60 @@
+
+page.data-v-d311227b {
+  height: 100%;
+  background-color: #f5f5f5;
+}
+.container.data-v-d311227b {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 状态栏 */
+.status-bar.data-v-d311227b {
+  padding: 20rpx 30rpx;
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+}
+
+/* 内容区域 */
+.content.data-v-d311227b {
+  flex: 1;
+  padding: 20rpx;
+}
+
+/* 公共卡片样式 */
+.report-section.data-v-d311227b, .device-section.data-v-d311227b, .monitor-section.data-v-d311227b {
+  background: #fff;
+  border-radius: 16rpx;
+  margin-bottom: 20rpx;
+  padding: 20rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.05);
+}
+.green.data-v-d311227b { color: #09bb07;
+}
+.red.data-v-d311227b { color: #e64340;
+}
+.value.data-v-d311227b { color: #666;
+}
+.timestamp.data-v-d311227b { color: #999;
+}
+
+/* 详细布局样式（根据实际尺寸调整） */
+.stats-row.data-v-d311227b {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30rpx;
+}
+.device-section.data-v-d311227b {
+  display: flex;
+  justify-content: space-between;
+}
+.device-card.data-v-d311227b {
+    width: 48%;
+    padding: 20rpx;
+}
+.monitor-item.data-v-d311227b {
+  padding: 20rpx;
+  border-bottom: 1rpx solid #eee;
+}

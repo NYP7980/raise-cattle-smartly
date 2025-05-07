@@ -1,0 +1,46 @@
+{
+  "pages": [
+    "pages/main/index",
+    "pages/map/index",
+    "pages/livestock/index",
+    "pages/manage/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "borderStyle": "black",
+    "backgroundColor": "#fff",
+    "color": "#000",
+    "selectedColor": "#0BCE77",
+    "list": [
+      {
+        "pagePath": "pages/main/index",
+        "iconPath": "/static/footer/home1.png",
+        "selectedIconPath": "/static/footer/home.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/map/index",
+        "iconPath": "/static/footer/map1.png",
+        "selectedIconPath": "/static/footer/map.png",
+        "text": "地图"
+      },
+      {
+        "pagePath": "pages/livestock/index",
+        "iconPath": "/static/footer/cow1.png",
+        "selectedIconPath": "/static/footer/cow.png",
+        "text": "牲畜"
+      },
+      {
+        "pagePath": "pages/manage/index",
+        "iconPath": "/static/footer/manage1.png",
+        "selectedIconPath": "/static/footer/manage.png",
+        "text": "管理"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"index.js","sources":["E:/HBuilderX.4.64.2025042916/HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvbWFuYWdlL2luZGV4LnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/pages/manage/index.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}
