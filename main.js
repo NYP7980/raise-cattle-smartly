@@ -1,5 +1,17 @@
 import App from './App.vue'
-
+// #ifdef H5
+// H5 端使用 link 标签引入
+document.addEventListener('DOMContentLoaded', () => {
+  const link = document.createElement('link')
+  link.rel = 'stylesheet'
+  link.href = '/static/fonts/iconfont.css'
+  document.head.appendChild(link)
+})
+// #endif
+// #ifndef H5
+// 非 H5 平台保持原引入方式
+import "./static/fonts/iconfont.css"
+// #endif
 // #ifndef VUE3
 import Vue from 'vue'
 Vue.config.productionTip = false

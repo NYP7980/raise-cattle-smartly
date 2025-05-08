@@ -3,15 +3,15 @@ import { onLaunch, onShow, onHide } from '@dcloudio/uni-app'
 
 onLaunch(() => {
   console.log('App Launch')
-  setTimeout(() => {
-    uni.setTabBarBadge({
-      index: 1,
-      text: '31'
-    })
-    uni.showTabBarRedDot({
-      index: 3
-    })
-  }, 1000)
+  // setTimeout(() => {
+  //   uni.setTabBarBadge({
+  //     index: 1,
+  //     text: '31'
+  //   })
+  //   uni.showTabBarRedDot({
+  //     index: 3
+  //   })
+  // }, 1000)
 })
 
 onShow(() => {
@@ -24,8 +24,12 @@ onHide(() => {
 </script>
 
 <style>
+	@import "./static/fonts/iconfont.css"
 .main {
   width: 100%;
   height: 100%;
+}
+.page-title{
+	color:#fff;
 }
 </style>

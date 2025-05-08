@@ -4,39 +4,42 @@
 		{
 			"path": "pages/main/index",
 			"style": {
-				"navigationBarTitleText": "首页"
+				"navigationBarTitleText": " "
 			}
 		},
 		{
 			"path": "pages/map/index",
 			"style": {
-				"navigationBarTitleText": "地图"
+				"navigationBarTitleText": " "
 			}
 		},
 		{
 			"path": "pages/livestock/index",
 			"style": {
-				"navigationBarTitleText": "牲畜"
+				"navigationBarTitleText": " "
 			}
 		},
 		{
 			"path": "pages/manage/index",
 			"style": {
-				"navigationBarTitleText": "管理"
+				"navigationBarTitleText": " "
 			}
 		}
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
-		// "navigationBarTitleText": "uni-app",
 		"navigationBarBackgroundColor": "#F8F8F8",
-		"backgroundColor": "#F8F8F8"
+		"backgroundColor": "#F8F8F8",
+		 "navigationStyle": "custom"
 	},
 	"tabBar": {
 		"borderStyle": "black",
 		"backgroundColor": "#fff",
 		"color": "#000",
+		"selectedColor": "$theme-color",
+		// #ifdef H5||APP 
 		"selectedColor": "#0BCE77",
+		// #endif
 		"list": [{
 				"pagePath": "pages/main/index",
 				"iconPath": "/static/footer/home1.png",

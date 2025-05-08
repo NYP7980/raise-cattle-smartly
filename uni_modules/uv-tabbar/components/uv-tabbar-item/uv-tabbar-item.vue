@@ -21,14 +21,6 @@
 				    name="inactive-icon"
 				/>
 			</template>
-			<uv-badge
-				absolute
-				:offset="[0, dot ? '34rpx' : badge > 9 ? '14rpx' : '20rpx']"
-			    :customStyle="badgeStyle"
-			    :isDot="dot"
-			    :value="badge || (dot ? 1 : null)"
-			    :show="dot || badge > 0"
-			></uv-badge>
 		</view>
 		
 		<slot name="text">

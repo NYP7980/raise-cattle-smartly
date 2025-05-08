@@ -8,13 +8,14 @@
   "window": {
     "navigationBarTextStyle": "black",
     "navigationBarBackgroundColor": "#F8F8F8",
-    "backgroundColor": "#F8F8F8"
+    "backgroundColor": "#F8F8F8",
+    "navigationStyle": "custom"
   },
   "tabBar": {
     "borderStyle": "black",
     "backgroundColor": "#fff",
     "color": "#000",
-    "selectedColor": "#0BCE77",
+    "selectedColor": "$theme-color",
     "list": [
       {
         "pagePath": "pages/main/index",

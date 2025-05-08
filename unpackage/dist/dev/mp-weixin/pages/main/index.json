@@ -1,4 +1,8 @@
 {
-  "navigationBarTitleText": "首页",
-  "usingComponents": {}
+  "navigationBarTitleText": " ",
+  "usingComponents": {
+    "uv-icon": "../../uni_modules/uv-icon/components/uv-icon/uv-icon",
+    "uv-badge": "../../uni_modules/uv-badge/components/uv-badge/uv-badge",
+    "uv-datetime-picker": "../../uni_modules/uv-datetime-picker/components/uv-datetime-picker/uv-datetime-picker"
+  }
 }

@@ -12,15 +12,6 @@ const _sfc_main = {
   setup(__props) {
     common_vendor.onLaunch(() => {
       common_vendor.index.__f__("log", "at App.vue:5", "App Launch");
-      setTimeout(() => {
-        common_vendor.index.setTabBarBadge({
-          index: 1,
-          text: "31"
-        });
-        common_vendor.index.showTabBarRedDot({
-          index: 3
-        });
-      }, 1e3);
     });
     common_vendor.onShow(() => {
       common_vendor.index.__f__("log", "at App.vue:18", "App Show");

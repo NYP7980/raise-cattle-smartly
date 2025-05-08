@@ -1,45 +1,925 @@
-
-body[data-v-d311227b] {
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+uni-view[data-v-b7a6dd5d], uni-scroll-view[data-v-b7a6dd5d], uni-swiper-item[data-v-b7a6dd5d] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+@font-face {
+  font-family: "uvicon-iconfont";
+  src: url("../../assets/uvicons.04d281cc.ttf") format("truetype");
+}
+.uv-icon[data-v-b7a6dd5d] {
+  display: flex;
+  align-items: center;
+}
+.uv-icon--left[data-v-b7a6dd5d] {
+  flex-direction: row-reverse;
+  align-items: center;
+}
+.uv-icon--right[data-v-b7a6dd5d] {
+  flex-direction: row;
+  align-items: center;
+}
+.uv-icon--top[data-v-b7a6dd5d] {
+  flex-direction: column-reverse;
+  justify-content: center;
+}
+.uv-icon--bottom[data-v-b7a6dd5d] {
+  flex-direction: column;
+  justify-content: center;
+}
+.uv-icon__icon[data-v-b7a6dd5d] {
+  font-family: uvicon-iconfont;
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.uv-icon__icon--primary[data-v-b7a6dd5d] {
+  color: #3c9cff;
+}
+.uv-icon__icon--success[data-v-b7a6dd5d] {
+  color: #5ac725;
+}
+.uv-icon__icon--error[data-v-b7a6dd5d] {
+  color: #f56c6c;
+}
+.uv-icon__icon--warning[data-v-b7a6dd5d] {
+  color: #f9ae3d;
+}
+.uv-icon__icon--info[data-v-b7a6dd5d] {
+  color: #909399;
+}
+.uv-icon__img[data-v-b7a6dd5d] {
+  height: auto;
+  will-change: transform;
+}
+.uv-icon__label[data-v-b7a6dd5d] {
+  line-height: 1;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+uni-view[data-v-91e4945b], uni-scroll-view[data-v-91e4945b], uni-swiper-item[data-v-91e4945b] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.uv-badge[data-v-91e4945b] {
+  border-top-right-radius: 100px;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  display: flex;
+  flex-direction: row;
+  line-height: 11px;
+  text-align: center;
+  font-size: 11px;
+  color: #FFFFFF;
+}
+.uv-badge--dot[data-v-91e4945b] {
+  height: 8px;
+  width: 8px;
+}
+.uv-badge--inverted[data-v-91e4945b] {
+  font-size: 13px;
+}
+.uv-badge--not-dot[data-v-91e4945b] {
+  padding: 2px 5px;
+}
+.uv-badge--horn[data-v-91e4945b] {
+  border-bottom-left-radius: 0;
+}
+.uv-badge--primary[data-v-91e4945b] {
+  background-color: #3c9cff;
+}
+.uv-badge--primary--inverted[data-v-91e4945b] {
+  color: #3c9cff;
+}
+.uv-badge--error[data-v-91e4945b] {
+  background-color: #f56c6c;
+}
+.uv-badge--error--inverted[data-v-91e4945b] {
+  color: #f56c6c;
+}
+.uv-badge--success[data-v-91e4945b] {
+  background-color: #5ac725;
+}
+.uv-badge--success--inverted[data-v-91e4945b] {
+  color: #5ac725;
+}
+.uv-badge--info[data-v-91e4945b] {
+  background-color: #909399;
+}
+.uv-badge--info--inverted[data-v-91e4945b] {
+  color: #909399;
+}
+.uv-badge--warning[data-v-91e4945b] {
+  background-color: #f9ae3d;
+}
+.uv-badge--warning--inverted[data-v-91e4945b] {
+  color: #f9ae3d;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-line-1[data-v-298cf9e4] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-2[data-v-298cf9e4] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-3[data-v-298cf9e4] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-4[data-v-298cf9e4] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-5[data-v-298cf9e4] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical !important;
+}
+.uv-border-bottom[data-v-298cf9e4] {
+  border-bottom-width: 0.5px !important;
+  border-color: #dadbde !important;
+  border-bottom-style: solid;
+}
+.uv-hover-class[data-v-298cf9e4] {
+  opacity: 0.7;
+}
+uni-view[data-v-298cf9e4], uni-scroll-view[data-v-298cf9e4], uni-swiper-item[data-v-298cf9e4] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.uv-toolbar[data-v-298cf9e4] {
+  height: 42px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.uv-toolbar__wrapper__cancel[data-v-298cf9e4] {
+  color: #909193;
+  font-size: 15px;
+  padding: 0 15px;
+}
+.uv-toolbar__title[data-v-298cf9e4] {
+  color: #303133;
+  padding: 0 1.875rem;
+  font-size: 16px;
+  flex: 1;
+  text-align: center;
+}
+.uv-toolbar__wrapper__confirm[data-v-298cf9e4] {
+  color: #3c9cff;
+  font-size: 15px;
+  padding: 0 15px;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+uni-view[data-v-29b619ea], uni-scroll-view[data-v-29b619ea], uni-swiper-item[data-v-29b619ea] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.uv-loading-icon[data-v-29b619ea] {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  color: #c8c9cc;
+}
+.uv-loading-icon__text[data-v-29b619ea] {
+  margin-left: 4px;
+  color: #606266;
+  font-size: 14px;
+  line-height: 20px;
+}
+.uv-loading-icon__spinner[data-v-29b619ea] {
+  width: 30px;
+  height: 30px;
+  position: relative;
+  box-sizing: border-box;
+  max-width: 100%;
+  max-height: 100%;
+  animation: uv-rotate-29b619ea 1s linear infinite;
+}
+.uv-loading-icon__spinner--semicircle[data-v-29b619ea] {
+  border-width: 2px;
+  border-color: transparent;
+  border-top-right-radius: 100px;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-style: solid;
+}
+.uv-loading-icon__spinner--circle[data-v-29b619ea] {
+  border-top-right-radius: 100px;
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-width: 2px;
+  border-top-color: #e5e5e5;
+  border-right-color: #e5e5e5;
+  border-bottom-color: #e5e5e5;
+  border-left-color: #e5e5e5;
+  border-style: solid;
+}
+.uv-loading-icon--vertical[data-v-29b619ea] {
+  flex-direction: column;
+}
+[data-v-29b619ea]:host {
+  font-size: 0px;
+  line-height: 1;
+}
+.uv-loading-icon__spinner--spinner[data-v-29b619ea] {
+  animation-timing-function: steps(12);
+}
+.uv-loading-icon__text[data-v-29b619ea]:empty {
+  display: none;
+}
+.uv-loading-icon--vertical .uv-loading-icon__text[data-v-29b619ea] {
+  margin: 6px 0 0;
+  color: #606266;
+}
+.uv-loading-icon__dot[data-v-29b619ea] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
   height: 100%;
-  background-color: #f5f5f5;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:before {
+  display: block;
+  width: 2px;
+  height: 25%;
+  margin: 0 auto;
+  background-color: currentColor;
+  border-radius: 40%;
+  content: " ";
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(1) {
+  transform: rotate(30deg);
+  opacity: 1;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(2) {
+  transform: rotate(60deg);
+  opacity: 0.9375;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(3) {
+  transform: rotate(90deg);
+  opacity: 0.875;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(4) {
+  transform: rotate(120deg);
+  opacity: 0.8125;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(5) {
+  transform: rotate(150deg);
+  opacity: 0.75;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(6) {
+  transform: rotate(180deg);
+  opacity: 0.6875;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(7) {
+  transform: rotate(210deg);
+  opacity: 0.625;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(8) {
+  transform: rotate(240deg);
+  opacity: 0.5625;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(9) {
+  transform: rotate(270deg);
+  opacity: 0.5;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(10) {
+  transform: rotate(300deg);
+  opacity: 0.4375;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(11) {
+  transform: rotate(330deg);
+  opacity: 0.375;
+}
+.uv-loading-icon__dot[data-v-29b619ea]:nth-of-type(12) {
+  transform: rotate(360deg);
+  opacity: 0.3125;
+}
+@keyframes uv-rotate-29b619ea {
+0% {
+    transform: rotate(0deg);
+}
+to {
+    transform: rotate(1turn);
+}
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-overlay[data-v-7303e1aa] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-status-bar[data-v-f5bd6f5a] {
+  width: 100%;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-safe-bottom[data-v-560f16b2] {
+  width: 100%;
+}
+.uv-safe-area-inset-top[data-v-560f16b2] {
+  padding-top: 0;
+  padding-top: constant(safe-area-inset-top);
+  padding-top: env(safe-area-inset-top);
+}
+.uv-safe-area-inset-right[data-v-560f16b2] {
+  padding-right: 0;
+  padding-right: constant(safe-area-inset-right);
+  padding-right: env(safe-area-inset-right);
+}
+.uv-safe-area-inset-bottom[data-v-560f16b2] {
+  padding-bottom: 0;
+  padding-bottom: constant(safe-area-inset-bottom);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.uv-safe-area-inset-left[data-v-560f16b2] {
+  padding-left: 0;
+  padding-left: constant(safe-area-inset-left);
+  padding-left: env(safe-area-inset-left);
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-popup[data-v-01a3ad6e] {
+  position: fixed;
+  z-index: 99;
+}
+.uv-popup.top[data-v-01a3ad6e], .uv-popup.left[data-v-01a3ad6e], .uv-popup.right[data-v-01a3ad6e] {
+  top: 0;
+}
+.uv-popup .uv-popup__content[data-v-01a3ad6e] {
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+.uv-popup .uv-popup__content.left[data-v-01a3ad6e], .uv-popup .uv-popup__content.right[data-v-01a3ad6e] {
+  padding-top: 0;
+  flex: 1;
+}
+.uv-popup .uv-popup__content__close[data-v-01a3ad6e] {
+  position: absolute;
+}
+.uv-popup .uv-popup__content__close--hover[data-v-01a3ad6e] {
+  opacity: 0.4;
+}
+.uv-popup .uv-popup__content__close--top-left[data-v-01a3ad6e] {
+  top: 15px;
+  left: 15px;
+}
+.uv-popup .uv-popup__content__close--top-right[data-v-01a3ad6e] {
+  top: 15px;
+  right: 15px;
+}
+.uv-popup .uv-popup__content__close--bottom-left[data-v-01a3ad6e] {
+  bottom: 15px;
+  left: 15px;
+}
+.uv-popup .uv-popup__content__close--bottom-right[data-v-01a3ad6e] {
+  right: 15px;
+  bottom: 15px;
+}
+.fixforpc-z-index[data-v-01a3ad6e] {
+  z-index: 999;
+}
+.fixforpc-top[data-v-01a3ad6e] {
+  top: 0;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.uv-line-1[data-v-f74a1703] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-2[data-v-f74a1703] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-3[data-v-f74a1703] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-4[data-v-f74a1703] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical !important;
+}
+.uv-line-5[data-v-f74a1703] {
+  display: -webkit-box !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-break: break-all;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical !important;
+}
+uni-view[data-v-f74a1703], uni-scroll-view[data-v-f74a1703], uni-swiper-item[data-v-f74a1703] {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  flex-grow: 0;
+  flex-basis: auto;
+  align-items: stretch;
+  align-content: flex-start;
+}
+.uv-picker[data-v-f74a1703] {
+  position: relative;
+}
+.uv-picker__view__column[data-v-f74a1703] {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  justify-content: center;
+}
+.uv-picker__view__column__item[data-v-f74a1703] {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  text-align: center;
+  display: block;
+  color: #303133;
+}
+.uv-picker__view__column__item--disabled[data-v-f74a1703] {
+  cursor: not-allowed;
+  opacity: 0.35;
+}
+.uv-picker--loading[data-v-f74a1703] {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.87);
+  z-index: 1000;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+@font-face {
+  font-family: "custom-icon"; /* Project id 4422677 */
+  src: 
+       url('data:application/x-font-woff2;charset=utf-8;base64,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') format('woff2');
+}
+.custom-icon[data-v-d311227b] {
+  font-family: "custom-icon" !important;
+  font-size: 20px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.custom-icon-tixingshixin[data-v-d311227b]:before {
+  content: "\ec72";
+}
+.custom-icon-bayonet-camera-full[data-v-d311227b]:before {
+  content: "\e964";
+}
+.custom-icon-shijian[data-v-d311227b]:before {
+  content: "\e64d";
+}
+.custom-icon-jinggao[data-v-d311227b]:before {
+  content: "\e620";
+}
+.custom-icon-jiankong[data-v-d311227b]:before {
+  content: "\e615";
+}
+.custom-icon-yichangshebei[data-v-d311227b]:before {
+  content: "\e697";
+}
+.custom-icon-mianji[data-v-d311227b]:before {
+  content: "\e65e";
+}
+.custom-icon-dianchi-mandian[data-v-d311227b]:before {
+  content: "\e7a4";
+}
+.custom-icon-dianchi-zhongdianliang[data-v-d311227b]:before {
+  content: "\e7a6";
+}
+.custom-icon-dianchi-meidian[data-v-d311227b]:before {
+  content: "\e7a8";
+}
+.custom-icon-mengniumuchang[data-v-d311227b]:before {
+  content: "\e637";
+}
+.custom-icon-zhouchang[data-v-d311227b]:before {
+  content: "\e600";
+}
+.custom-icon-tongzhixiaoxi[data-v-d311227b]:before {
+  content: "\e65f";
+}
+.custom-icon-kongqiwendu[data-v-d311227b]:before {
+  content: "\e602";
+}
+.custom-icon-kongqishidu[data-v-d311227b]:before {
+  content: "\ea33";
+}
+.custom-icon-guangzhaoqiangdu[data-v-d311227b]:before {
+  content: "\ea32";
+}
+.custom-icon-eryanghuatan[data-v-d311227b]:before {
+  content: "\e7e6";
+}
+.custom-icon-liuhuaqing[data-v-d311227b]:before {
+  content: "\e7e7";
+}
+.custom-icon-anqi[data-v-d311227b]:before {
+  content: "\e8b5";
+}
+.custom-icon-jiawan[data-v-d311227b]:before {
+  content: "\e8b8";
+}
+body[data-v-d311227b],
+.main[data-v-d311227b] {
+  height: 100%;
+  background: url(../../static/imgs/headerBg.png) no-repeat;
+  background-position: 0 -0.3125rem;
+  background-size: 100% auto;
+}
+.header[data-v-d311227b] {
+  height: 0.9375rem;
+  display: flex;
+  padding: 0.625rem;
+}
+.msg-box[data-v-d311227b] {
+  width: auto;
+  height: 3.125rem;
+  position: relative;
+}
+.badge-box[data-v-d311227b] {
+  position: absolute;
+  top: 0;
+  left: 0.46875rem;
+}
+.uv-icon-bell[data-v-d311227b] {
+  width: 45%;
 }
 .container[data-v-d311227b] {
-  height: 100vh;
+  height: 100%;
   display: flex;
   flex-direction: column;
 }
-
-/* 状态栏 */
-.status-bar[data-v-d311227b] {
-  padding: 0.625rem 0.9375rem;
-  display: flex;
-  justify-content: space-between;
-  background-color: #fff;
-}
-
-/* 内容区域 */
 .content[data-v-d311227b] {
-  flex: 1;
+  width: auto;
   padding: 0.625rem;
 }
-
 /* 公共卡片样式 */
-.report-section[data-v-d311227b], .device-section[data-v-d311227b], .monitor-section[data-v-d311227b] {
+.report-section[data-v-d311227b],
+.device-section[data-v-d311227b],
+.monitor-section[data-v-d311227b] {
   background: #fff;
   border-radius: 0.5rem;
   margin-bottom: 0.625rem;
   padding: 0.625rem;
-  box-shadow: 0 0.125rem 0.375rem rgba(0,0,0,0.05);
+  box-shadow: 0 0.125rem 0.375rem rgba(0, 0, 0, 0.05);
 }
-.green[data-v-d311227b] { color: #09bb07;
+.report-section[data-v-d311227b] {
+  margin-top: 12%;
+  height: 8.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
 }
-.red[data-v-d311227b] { color: #e64340;
+.large-number[data-v-d311227b] {
+  font-size: 2rem;
 }
-.value[data-v-d311227b] { color: #666;
+.stats-row[data-v-d311227b] {
+  display: flex;
+  width: 100%;
 }
-.timestamp[data-v-d311227b] { color: #999;
+.stat-item[data-v-d311227b] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
-
+.time-picker[data-v-d311227b] {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+.title[data-v-d311227b] {
+  width: 100%;
+  font-weight: 500;
+  margin: 0.625rem;
+}
+.warning[data-v-d311227b] {
+  color: #f0ad4e;
+}
+.green[data-v-d311227b] {
+  color: #0BCE77;
+}
+.red[data-v-d311227b] {
+  color: #e64340;
+}
+.value[data-v-d311227b] {
+  color: #666;
+}
+.timestamp[data-v-d311227b] {
+  color: #999;
+}
 /* 详细布局样式（根据实际尺寸调整） */
 .stats-row[data-v-d311227b] {
   display: flex;
@@ -50,9 +930,11 @@ body[data-v-d311227b] {
   display: flex;
   justify-content: space-between;
 }
+.device-text[data-v-d311227b] {
+  width: 100%;
+}
 .device-card[data-v-d311227b] {
-    width: 48%;
-    padding: 0.625rem;
+  padding: 0.625rem;
 }
 .monitor-item[data-v-d311227b] {
   padding: 0.625rem;
