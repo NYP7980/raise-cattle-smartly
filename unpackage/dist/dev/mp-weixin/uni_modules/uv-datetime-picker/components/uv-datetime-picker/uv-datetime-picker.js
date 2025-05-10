@@ -290,7 +290,7 @@ if (!Math) {
 }
 function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
   return {
-    a: common_vendor.sr("picker", "0b5160d7-0"),
+    a: common_vendor.sr("picker", "4891a83d-0"),
     b: common_vendor.o($options.close),
     c: common_vendor.o($options.cancel),
     d: common_vendor.o($options.confirm),

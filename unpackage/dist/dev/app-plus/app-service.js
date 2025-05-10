@@ -1421,7 +1421,7 @@ if (uni.restoreGlobal) {
       /* CLASS */
     );
   }
-  const __easycom_0$3 = /* @__PURE__ */ _export_sfc(_sfc_main$f, [["render", _sfc_render$e], ["__scopeId", "data-v-b7a6dd5d"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-icon/components/uv-icon/uv-icon.vue"]]);
+  const __easycom_0$3 = /* @__PURE__ */ _export_sfc(_sfc_main$f, [["render", _sfc_render$e], ["__scopeId", "data-v-b7a6dd5d"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-icon/components/uv-icon/uv-icon.vue"]]);
   const props$6 = {
     props: {
       // 是否显示圆点
@@ -1554,7 +1554,7 @@ if (uni.restoreGlobal) {
       /* TEXT, CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$e, [["render", _sfc_render$d], ["__scopeId", "data-v-91e4945b"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-badge/components/uv-badge/uv-badge.vue"]]);
+  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$e, [["render", _sfc_render$d], ["__scopeId", "data-v-91e4945b"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-badge/components/uv-badge/uv-badge.vue"]]);
   const props$5 = {
     props: {
       // 是否展示工具条
@@ -1670,7 +1670,7 @@ if (uni.restoreGlobal) {
       /* CLASS, NEED_HYDRATION */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$d, [["render", _sfc_render$c], ["__scopeId", "data-v-298cf9e4"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-toolbar/components/uv-toolbar/uv-toolbar.vue"]]);
+  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$d, [["render", _sfc_render$c], ["__scopeId", "data-v-298cf9e4"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-toolbar/components/uv-toolbar/uv-toolbar.vue"]]);
   function colorGradient(startColor = "rgb(0, 0, 0)", endColor = "rgb(255, 255, 255)", step = 10) {
     const startRGB = hexToRgb(startColor, false);
     const startR = startRGB[0];
@@ -1945,7 +1945,7 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$1 = /* @__PURE__ */ _export_sfc(_sfc_main$c, [["render", _sfc_render$b], ["__scopeId", "data-v-29b619ea"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-loading-icon/components/uv-loading-icon/uv-loading-icon.vue"]]);
+  const __easycom_1$1 = /* @__PURE__ */ _export_sfc(_sfc_main$c, [["render", _sfc_render$b], ["__scopeId", "data-v-29b619ea"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-loading-icon/components/uv-loading-icon/uv-loading-icon.vue"]]);
   class MPAnimation {
     constructor(options, _this) {
       this.options = options;
@@ -2318,7 +2318,7 @@ if (uni.restoreGlobal) {
       vue.renderSlot(_ctx.$slots, "default")
     ], 14, ["animation"])) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$b, [["render", _sfc_render$a], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-transition/components/uv-transition/uv-transition.vue"]]);
+  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$b, [["render", _sfc_render$a], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-transition/components/uv-transition/uv-transition.vue"]]);
   const props$3 = {
     props: {
       // 是否显示遮罩
@@ -2392,7 +2392,7 @@ if (uni.restoreGlobal) {
       /* FORWARDED */
     }, 8, ["show", "duration", "custom-style", "onClick", "onTouchmove"]);
   }
-  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$a, [["render", _sfc_render$9], ["__scopeId", "data-v-7303e1aa"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-overlay/components/uv-overlay/uv-overlay.vue"]]);
+  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$a, [["render", _sfc_render$9], ["__scopeId", "data-v-7303e1aa"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-overlay/components/uv-overlay/uv-overlay.vue"]]);
   const props$2 = {
     props: {
       bgColor: {
@@ -2436,7 +2436,7 @@ if (uni.restoreGlobal) {
       /* STYLE */
     );
   }
-  const __easycom_1 = /* @__PURE__ */ _export_sfc(_sfc_main$9, [["render", _sfc_render$8], ["__scopeId", "data-v-f5bd6f5a"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-status-bar/components/uv-status-bar/uv-status-bar.vue"]]);
+  const __easycom_1 = /* @__PURE__ */ _export_sfc(_sfc_main$9, [["render", _sfc_render$8], ["__scopeId", "data-v-f5bd6f5a"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-status-bar/components/uv-status-bar/uv-status-bar.vue"]]);
   const _sfc_main$8 = {
     name: "uv-safe-bottom",
     mixins: [mpMixin, mixin],
@@ -2467,7 +2467,7 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     );
   }
-  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$8, [["render", _sfc_render$7], ["__scopeId", "data-v-560f16b2"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-safe-bottom/components/uv-safe-bottom/uv-safe-bottom.vue"]]);
+  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$8, [["render", _sfc_render$7], ["__scopeId", "data-v-560f16b2"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-safe-bottom/components/uv-safe-bottom/uv-safe-bottom.vue"]]);
   const _sfc_main$7 = {
     name: "uv-popup",
     components: {},
@@ -2890,7 +2890,7 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$7, [["render", _sfc_render$6], ["__scopeId", "data-v-01a3ad6e"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-popup/components/uv-popup/uv-popup.vue"]]);
+  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$7, [["render", _sfc_render$6], ["__scopeId", "data-v-01a3ad6e"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-popup/components/uv-popup/uv-popup.vue"]]);
   const props$1 = {
     props: {
       // 是否展示顶部的操作栏
@@ -3229,7 +3229,7 @@ if (uni.restoreGlobal) {
       /* STABLE */
     }, 8, ["round", "close-on-click-overlay", "onChange"]);
   }
-  const __easycom_0 = /* @__PURE__ */ _export_sfc(_sfc_main$6, [["render", _sfc_render$5], ["__scopeId", "data-v-f74a1703"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-picker/components/uv-picker/uv-picker.vue"]]);
+  const __easycom_0 = /* @__PURE__ */ _export_sfc(_sfc_main$6, [["render", _sfc_render$5], ["__scopeId", "data-v-f74a1703"], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-picker/components/uv-picker/uv-picker.vue"]]);
   const props = {
     props: {
       value: {
@@ -3873,7 +3873,7 @@ if (uni.restoreGlobal) {
       onChange: $options.change
     }, null, 8, ["closeOnClickOverlay", "closeOnClickConfirm", "columns", "title", "itemHeight", "showToolbar", "visibleItemCount", "defaultIndex", "cancelText", "confirmText", "cancelColor", "confirmColor", "round", "onClose", "onCancel", "onConfirm", "onChange"]);
   }
-  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$5, [["render", _sfc_render$4], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/uni_modules/uv-datetime-picker/components/uv-datetime-picker/uv-datetime-picker.vue"]]);
+  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$5, [["render", _sfc_render$4], ["__file", "D:/HBuilder/raise-cattle-smartly/uni_modules/uv-datetime-picker/components/uv-datetime-picker/uv-datetime-picker.vue"]]);
   const fn = function() {
     var t = 1e3, e = 6e4, n = 36e5, r = "millisecond", i = "second", s = "minute", u = "hour", a = "day", o = "week", c = "month", f = "quarter", h = "year", d = "date", l = "Invalid Date", $ = /^(\d{4})[-/]?(\d{1,2})?[-/]?(\d{0,2})[Tt\s]*(\d{1,2})?:?(\d{1,2})?:?(\d{1,2})?[.:]?(\d+)?$/, y = /\[([^\]]+)]|Y{1,4}|M{1,4}|D{1,2}|d{1,4}|H{1,2}|h{1,2}|a|A|m{1,2}|s{1,2}|Z{1,2}|SSS/g, M = { name: "en", weekdays: "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), months: "January_February_March_April_May_June_July_August_September_October_November_December".split("_"), ordinal: function(t2) {
       var e2 = ["th", "st", "nd", "rd"], n2 = t2 % 100;
@@ -4166,6 +4166,81 @@ if (uni.restoreGlobal) {
       __expose();
       const startPicker = vue.ref(null);
       const endPicker = vue.ref(null);
+      const active_tab = vue.ref(1);
+      const sensor_data = vue.reactive([
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气湿度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "甲烷",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "二氧化碳",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        }
+      ]);
+      const sensor_data_1 = vue.reactive([
+        {
+          title: "空气温度",
+          data: 99.1,
+          unit: "%RH"
+        },
+        {
+          title: "空气湿度",
+          data: 99.1,
+          unit: "%RH"
+        },
+        {
+          title: "甲烷",
+          data: 99.1,
+          unit: "%RH"
+        },
+        {
+          title: "二氧化碳",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        },
+        {
+          title: "空气温度",
+          data: 99.2,
+          unit: "%RH"
+        }
+      ]);
       const timeData = vue.reactive({
         start: dayjs().format("HH:mm"),
         // 当前时间
@@ -4200,13 +4275,16 @@ if (uni.restoreGlobal) {
         } else {
           timeData.end = timeStr;
         }
-        formatAppLog("log", "at pages/main/index.vue:135", "当前时间段：", timeData);
+        formatAppLog("log", "at pages/main/index.vue:223", "当前时间段：", timeData);
       };
       const formattedTime = vue.computed(() => ({
         start: timeData.start,
         end: timeData.end
       }));
-      const __returned__ = { startPicker, endPicker, timeData, setStartTime, setEndTime, handleConfirm, formattedTime, ref: vue.ref, reactive: vue.reactive, computed: vue.computed, get dayjs() {
+      const change_tab = (tab) => {
+        active_tab.value = tab;
+      };
+      const __returned__ = { startPicker, endPicker, active_tab, sensor_data, sensor_data_1, timeData, setStartTime, setEndTime, handleConfirm, formattedTime, change_tab, ref: vue.ref, reactive: vue.reactive, computed: vue.computed, get dayjs() {
         return dayjs;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
@@ -4253,9 +4331,16 @@ if (uni.restoreGlobal) {
                 ]),
                 vue.createElementVNode("view", null, [
                   vue.createElementVNode("view", { class: "time-picker" }, [
+                    vue.createVNode(_component_uv_icon, {
+                      name: "jinggao",
+                      "custom-prefix": "custom-icon"
+                    }),
                     vue.createElementVNode(
                       "text",
-                      { onClick: $setup.setStartTime },
+                      {
+                        class: "timestamp",
+                        onClick: $setup.setStartTime
+                      },
                       vue.toDisplayString($setup.timeData.start),
                       1
                       /* TEXT */
@@ -4263,7 +4348,10 @@ if (uni.restoreGlobal) {
                     vue.createElementVNode("p", null, "~"),
                     vue.createElementVNode(
                       "text",
-                      { onClick: $setup.setEndTime },
+                      {
+                        class: "timestamp",
+                        onClick: $setup.setEndTime
+                      },
                       vue.toDisplayString($setup.timeData.end),
                       1
                       /* TEXT */
@@ -4295,7 +4383,11 @@ if (uni.restoreGlobal) {
                 vue.createElementVNode("text", { class: "count" }, "34")
               ]),
               vue.createElementVNode("view", { class: "device-section" }, [
-                vue.createElementVNode("text", null, "监控设备"),
+                vue.createVNode(_component_uv_icon, {
+                  name: "jiankong",
+                  "custom-prefix": "custom-icon"
+                }),
+                vue.createElementVNode("text", { class: "device-text" }, "监控设备"),
                 vue.createElementVNode("text", { class: "count" }, "34")
               ]),
               vue.createCommentVNode(" 环境监控 "),
@@ -4303,18 +4395,122 @@ if (uni.restoreGlobal) {
                 vue.createElementVNode("text", { class: "section-title" }, "养殖棚环境监控"),
                 vue.createElementVNode("view", { class: "monitor-list" }, [
                   vue.createElementVNode("view", { class: "monitor-item" }, [
-                    vue.createElementVNode("text", { class: "green" }, "养殖棚一号"),
-                    vue.createElementVNode("view", { class: "sensor-data" }, [
-                      vue.createElementVNode("view", null, [
-                        vue.createElementVNode("text", null, "空气温度"),
-                        vue.createElementVNode("text", { class: "value" }, "99.2%RH")
-                      ]),
-                      vue.createElementVNode("view", null, [
-                        vue.createElementVNode("text", null, "空气湿度"),
-                        vue.createElementVNode("text", { class: "value" }, "99.2%RH")
-                      ])
+                    vue.createElementVNode("view", { class: "shed-tab-title" }, [
+                      vue.createElementVNode(
+                        "text",
+                        {
+                          onClick: _cache[0] || (_cache[0] = ($event) => $setup.change_tab(1)),
+                          class: vue.normalizeClass(["shed-tab", { "shed-tab-active": $setup.active_tab === 1 }])
+                        },
+                        "养殖棚一号",
+                        2
+                        /* CLASS */
+                      ),
+                      vue.createElementVNode(
+                        "text",
+                        {
+                          onClick: _cache[1] || (_cache[1] = ($event) => $setup.change_tab(2)),
+                          class: vue.normalizeClass(["shed-tab", { "shed-tab-active": $setup.active_tab === 2 }])
+                        },
+                        "养殖棚二号",
+                        2
+                        /* CLASS */
+                      )
                     ]),
-                    vue.createElementVNode("text", { class: "timestamp" }, "2024-01-18 15:00")
+                    vue.createElementVNode("view", { class: "sensor-detail" }, [
+                      $setup.active_tab == 1 ? (vue.openBlock(true), vue.createElementBlock(
+                        vue.Fragment,
+                        { key: 0 },
+                        vue.renderList($setup.sensor_data, (item) => {
+                          return vue.openBlock(), vue.createElementBlock("view", {
+                            class: "env-item",
+                            key: item
+                          }, [
+                            vue.createElementVNode("view", { class: "item-left" }, [
+                              vue.createElementVNode(
+                                "text",
+                                null,
+                                vue.toDisplayString(item.title),
+                                1
+                                /* TEXT */
+                              ),
+                              vue.createElementVNode("view", null, [
+                                vue.createElementVNode(
+                                  "text",
+                                  { class: "large-number" },
+                                  vue.toDisplayString(item.data),
+                                  1
+                                  /* TEXT */
+                                ),
+                                vue.createElementVNode(
+                                  "text",
+                                  { class: "timestamp unit" },
+                                  vue.toDisplayString(item.unit),
+                                  1
+                                  /* TEXT */
+                                )
+                              ]),
+                              vue.createElementVNode(
+                                "text",
+                                { class: "timestamp" },
+                                vue.toDisplayString($setup.dayjs().format("MM-DD HH:mm")),
+                                1
+                                /* TEXT */
+                              )
+                            ]),
+                            vue.createElementVNode("view", { class: "ball" })
+                          ]);
+                        }),
+                        128
+                        /* KEYED_FRAGMENT */
+                      )) : vue.createCommentVNode("v-if", true),
+                      $setup.active_tab == 2 ? (vue.openBlock(true), vue.createElementBlock(
+                        vue.Fragment,
+                        { key: 1 },
+                        vue.renderList($setup.sensor_data_1, (item) => {
+                          return vue.openBlock(), vue.createElementBlock("view", {
+                            class: "env-item",
+                            key: item
+                          }, [
+                            vue.createElementVNode("view", { class: "item-left" }, [
+                              vue.createElementVNode(
+                                "text",
+                                null,
+                                vue.toDisplayString(item.title),
+                                1
+                                /* TEXT */
+                              ),
+                              vue.createElementVNode("view", null, [
+                                vue.createElementVNode(
+                                  "text",
+                                  { class: "large-number" },
+                                  vue.toDisplayString(item.data),
+                                  1
+                                  /* TEXT */
+                                ),
+                                vue.createElementVNode(
+                                  "text",
+                                  { class: "timestamp unit" },
+                                  vue.toDisplayString(item.unit),
+                                  1
+                                  /* TEXT */
+                                )
+                              ]),
+                              vue.createElementVNode(
+                                "text",
+                                { class: "timestamp" },
+                                vue.toDisplayString($setup.dayjs().format("MM-DD HH:mm")),
+                                1
+                                /* TEXT */
+                              )
+                            ]),
+                            vue.createElementVNode("view", { class: "ball" })
+                          ]);
+                        }),
+                        128
+                        /* KEYED_FRAGMENT */
+                      )) : vue.createCommentVNode("v-if", true)
+                    ])
                   ])
                 ])
               ])
@@ -4325,35 +4521,220 @@ if (uni.restoreGlobal) {
           ref: "startPicker",
           "model-value": $setup.timeData.start,
           mode: "time",
-          onConfirm: _cache[0] || (_cache[0] = ($event) => $setup.handleConfirm("start", $event))
+          onConfirm: _cache[2] || (_cache[2] = ($event) => $setup.handleConfirm("start", $event))
         }, null, 8, ["model-value"]),
         vue.createVNode(_component_uv_datetime_picker, {
           ref: "endPicker",
           "model-value": $setup.timeData.end,
           mode: "time",
-          onConfirm: _cache[1] || (_cache[1] = ($event) => $setup.handleConfirm("end", $event))
+          onConfirm: _cache[3] || (_cache[3] = ($event) => $setup.handleConfirm("end", $event))
         }, null, 8, ["model-value"])
       ],
       64
       /* STABLE_FRAGMENT */
     );
   }
-  const PagesMainIndex = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["render", _sfc_render$3], ["__scopeId", "data-v-d311227b"], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/pages/main/index.vue"]]);
-  const _sfc_main$3 = {};
-  function _sfc_render$2(_ctx, _cache) {
-    return vue.openBlock(), vue.createElementBlock("view", { class: "main" }, " 地图 ");
+  const PagesMainIndex = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["render", _sfc_render$3], ["__scopeId", "data-v-d311227b"], ["__file", "D:/HBuilder/raise-cattle-smartly/pages/main/index.vue"]]);
+  const _imports_0 = "/static/map/area.jpg";
+  const _imports_1 = "/static/map/p.png";
+  const _sfc_main$3 = {
+    __name: "index",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const num = vue.ref(66);
+      const latitude = vue.ref(43.4333);
+      const longitude = vue.ref(116);
+      const windowHeight = vue.ref(0);
+      const screenHeight = vue.ref(0);
+      const getHeight = () => {
+        windowHeight.value = uni.getSystemInfoSync().windowHeight;
+        formatAppLog("log", "at pages/map/index.vue:64", windowHeight.value);
+        screenHeight.value = uni.getSystemInfoSync().screenHeight;
+        formatAppLog("log", "at pages/map/index.vue:67", screenHeight.value);
+      };
+      getHeight();
+      const covers = vue.ref([
+        {
+          id: 1,
+          latitude: 43.4333,
+          longitude: 116,
+          iconPath: "/static/map/cow.png",
+          width: 40,
+          height: 40
+        },
+        {
+          id: 2,
+          latitude: 43.5,
+          longitude: 116.005,
+          iconPath: "/static/map/cow.png",
+          width: 40,
+          height: 40
+        }
+      ]);
+      const polygons = vue.ref([{
+        points: [
+          {
+            latitude: 43.42,
+            longitude: 115.99
+          },
+          {
+            latitude: 43.44,
+            longitude: 115.98
+          },
+          {
+            latitude: 43.45,
+            longitude: 116.01
+          },
+          {
+            latitude: 43.43,
+            longitude: 116.02
+          },
+          {
+            latitude: 43.41,
+            longitude: 116
+          }
+        ],
+        strokeWidth: 4,
+        strokeColor: "#0bcb75",
+        fillColor: "#b1e5bb"
+      }]);
+      vue.onMounted(() => {
+        const polygonPoints = polygons.value[0].points;
+        const newMarkers = polygonPoints.map((point, index2) => ({
+          id: index2 + 3,
+          // 给新的标记点设置不同的id
+          latitude: point.latitude,
+          longitude: point.longitude,
+          iconPath: "/static/map/seat.png",
+          // 这里使用你想要的图标路径
+          width: 40,
+          height: 40
+        }));
+        covers.value = [...covers.value, ...newMarkers];
+      });
+      const statisticsRef = vue.ref(null);
+      const statisticsGroup1Ref = vue.ref(null);
+      const statisticsGroup2Ref = vue.ref(null);
+      const handleFocus = () => {
+        if (statisticsGroup1Ref.value) {
+          statisticsGroup1Ref.value.style.display = "none";
+        }
+        if (statisticsGroup2Ref.value) {
+          statisticsGroup2Ref.value.style.display = "none";
+        }
+        if (statisticsRef.value) {
+          statisticsRef.value.style.backgroundColor = "transparent";
+        }
+        formatAppLog("log", "at pages/map/index.vue:147", 11111);
+      };
+      const handleBlur = () => {
+        if (statisticsGroup1Ref.value) {
+          statisticsGroup1Ref.value.style.display = "flex";
+        }
+        if (statisticsGroup2Ref.value) {
+          statisticsGroup2Ref.value.style.display = "flex";
+        }
+        if (statisticsRef.value) {
+          statisticsRef.value.style.backgroundColor = "#fff";
+        }
+        formatAppLog("log", "at pages/map/index.vue:161", 22222);
+      };
+      const __returned__ = { num, latitude, longitude, windowHeight, screenHeight, getHeight, covers, polygons, statisticsRef, statisticsGroup1Ref, statisticsGroup2Ref, handleFocus, handleBlur, ref: vue.ref, onMounted: vue.onMounted };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$2(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock("view", { class: "box" }, [
+      vue.createElementVNode("view", { class: "content" }, [
+        vue.createElementVNode("view", { class: "page-body" }, [
+          vue.createElementVNode("view", { class: "page-section page-section-gap" })
+        ])
+      ]),
+      vue.createElementVNode(
+        "view",
+        {
+          class: "statistics",
+          ref: "statisticsRef"
+        },
+        [
+          vue.createElementVNode(
+            "view",
+            {
+              class: "statisticsGroup1",
+              ref: "statisticsGroup1Ref"
+            },
+            [
+              vue.createElementVNode("view", { class: "in-fence" }, [
+                vue.createElementVNode("view", { class: "text" }, [
+                  vue.createElementVNode("view", { class: "data" }, [
+                    vue.createElementVNode(
+                      "view",
+                      { class: "num" },
+                      vue.toDisplayString($setup.num),
+                      1
+                      /* TEXT */
+                    ),
+                    vue.createElementVNode("view", { class: "unit" }, "头")
+                  ]),
+                  vue.createElementVNode("view", { class: "account" }, " 栏内 ")
+                ])
+              ]),
+              vue.createElementVNode("view", { class: "out-fence" }, [
+                vue.createElementVNode("view", { class: "text" }, [
+                  vue.createElementVNode("view", { class: "data" }, [
+                    vue.createElementVNode(
+                      "view",
+                      { class: "num" },
+                      vue.toDisplayString($setup.num),
+                      1
+                      /* TEXT */
+                    ),
+                    vue.createElementVNode("view", { class: "unit" }, "头")
+                  ]),
+                  vue.createElementVNode("view", { class: "account" }, " 栏外 ")
+                ])
+              ])
+            ],
+            512
+            /* NEED_PATCH */
+          ),
+          vue.createElementVNode(
+            "view",
+            {
+              class: "statisticsGroup2",
+              ref: "statisticsGroup2Ref"
+            },
+            [
+              vue.createElementVNode("view", { class: "area" }, [
+                vue.createElementVNode("image", { src: _imports_0 }),
+                vue.createTextVNode("面积:5000 ")
+              ]),
+              vue.createElementVNode("view", { class: "perimeter" }, [
+                vue.createElementVNode("image", { src: _imports_1 }),
+                vue.createTextVNode("周长:2000 ")
+              ])
+            ],
+            512
+            /* NEED_PATCH */
+          )
+        ],
+        512
+        /* NEED_PATCH */
+      )
+    ]);
   }
-  const PagesMapIndex = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["render", _sfc_render$2], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/pages/map/index.vue"]]);
+  const PagesMapIndex = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["render", _sfc_render$2], ["__scopeId", "data-v-a3704cdf"], ["__file", "D:/HBuilder/raise-cattle-smartly/pages/map/index.vue"]]);
   const _sfc_main$2 = {};
   function _sfc_render$1(_ctx, _cache) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "main" }, " 牲畜 ");
   }
-  const PagesLivestockIndex = /* @__PURE__ */ _export_sfc(_sfc_main$2, [["render", _sfc_render$1], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/pages/livestock/index.vue"]]);
+  const PagesLivestockIndex = /* @__PURE__ */ _export_sfc(_sfc_main$2, [["render", _sfc_render$1], ["__file", "D:/HBuilder/raise-cattle-smartly/pages/livestock/index.vue"]]);
   const _sfc_main$1 = {};
   function _sfc_render(_ctx, _cache) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "main" }, " 管理 ");
   }
-  const PagesManageIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/pages/manage/index.vue"]]);
+  const PagesManageIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "D:/HBuilder/raise-cattle-smartly/pages/manage/index.vue"]]);
   __definePage("pages/main/index", PagesMainIndex);
   __definePage("pages/map/index", PagesMapIndex);
   __definePage("pages/livestock/index", PagesLivestockIndex);
@@ -4382,7 +4763,7 @@ if (uni.restoreGlobal) {
       return __returned__;
     }
   };
-  const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "D:/code/HBuilder/uniapp/projects/project1-RaiseCattleSmartly/App.vue"]]);
+  const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "D:/HBuilder/raise-cattle-smartly/App.vue"]]);
   function createApp() {
     const app = vue.createVueApp(App);
     return {

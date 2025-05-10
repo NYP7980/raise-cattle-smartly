@@ -7040,9 +7040,9 @@ function isConsoleWritable() {
   return isWritable;
 }
 function initRuntimeSocketService() {
-  const hosts = "26.81.154.14,192.168.1.4,192.168.27.1,192.168.174.1,127.0.0.1";
+  const hosts = "192.168.141.187,127.0.0.1";
   const port = "8090";
-  const id = "mp-weixin_tNkqhQ";
+  const id = "mp-weixin_iS35hh";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();
@@ -8004,6 +8004,7 @@ exports.n = n;
 exports.o = o;
 exports.onHide = onHide;
 exports.onLaunch = onLaunch;
+exports.onMounted = onMounted;
 exports.onShow = onShow;
 exports.p = p;
 exports.reactive = reactive;

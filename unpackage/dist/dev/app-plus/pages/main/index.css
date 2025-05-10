@@ -866,8 +866,7 @@ body[data-v-d311227b],
 }
 /* 公共卡片样式 */
 .report-section[data-v-d311227b],
-.device-section[data-v-d311227b],
-.monitor-section[data-v-d311227b] {
+.device-section[data-v-d311227b] {
   background: #fff;
   border-radius: 0.5rem;
   margin-bottom: 0.625rem;
@@ -883,7 +882,7 @@ body[data-v-d311227b],
   align-items: center;
 }
 .large-number[data-v-d311227b] {
-  font-size: 2rem;
+  font-size: 1.875rem;
 }
 .stats-row[data-v-d311227b] {
   display: flex;
@@ -917,9 +916,6 @@ body[data-v-d311227b],
 .value[data-v-d311227b] {
   color: #666;
 }
-.timestamp[data-v-d311227b] {
-  color: #999;
-}
 /* 详细布局样式（根据实际尺寸调整） */
 .stats-row[data-v-d311227b] {
   display: flex;
@@ -927,6 +923,7 @@ body[data-v-d311227b],
   margin-top: 0.9375rem;
 }
 .device-section[data-v-d311227b] {
+  margin: 0.9375rem;
   display: flex;
   justify-content: space-between;
 }
@@ -936,7 +933,49 @@ body[data-v-d311227b],
 .device-card[data-v-d311227b] {
   padding: 0.625rem;
 }
-.monitor-item[data-v-d311227b] {
+.monitor-section[data-v-d311227b] {
   padding: 0.625rem;
+}
+.section-title[data-v-d311227b] {
   border-bottom: 0.03125rem solid #eee;
+}
+.sensor-detail[data-v-d311227b] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.shed-tab-title[data-v-d311227b] {
+  padding: 1.25rem 0;
+}
+.shed-tab[data-v-d311227b] {
+  padding-right: 1.25rem;
+}
+.shed-tab-active[data-v-d311227b] {
+  color: #0BCE77;
+}
+.env-item[data-v-d311227b] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #E7F6F0;
+  width: 42%;
+  padding: 0.625rem;
+  border-radius: 0.5rem;
+  margin-bottom: 0.9375rem;
+}
+.item-left[data-v-d311227b] {
+  width: 60%;
+}
+.ball[data-v-d311227b] {
+  width: 2.8125rem;
+  height: 2.8125rem;
+  border-radius: 50%;
+  background: #79E0B2;
+  margin-left: 0.3125rem;
+}
+.timestamp[data-v-d311227b] {
+  color: #999;
+}
+.unit[data-v-d311227b] {
+  width: 100%;
 }

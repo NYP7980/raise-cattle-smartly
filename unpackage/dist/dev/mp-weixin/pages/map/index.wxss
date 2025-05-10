@@ -1,0 +1,232 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.box.data-v-a3704cdf {
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+.content.data-v-a3704cdf {
+  flex: 1;
+  background-color: aqua;
+}
+.statistics.data-v-a3704cdf {
+  width: 696rpx;
+  height: 224rpx;
+  background: #fff;
+  margin: 0 auto;
+  border-radius: 20rpx;
+  position: absolute;
+  left: 50%;
+  top: 90%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.statistics .statisticsGroup1.data-v-a3704cdf,
+.statistics .statisticsGroup2.data-v-a3704cdf {
+  display: flex;
+  flex-direction: row;
+}
+.statistics .roll-call-box.data-v-a3704cdf {
+  width: 126rpx;
+  height: 126rpx;
+  background-color: #0bcb75;
+  border: 2rpx solid #05b868;
+  border-radius: 50%;
+  font-size: 30rpx;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  line-height: 126rpx;
+  padding: 0;
+  margin-bottom: 10rpx;
+}
+.in-fence.data-v-a3704cdf {
+  width: 304rpx;
+  height: 100%;
+}
+.in-fence .num.data-v-a3704cdf,
+.in-fence .unit.data-v-a3704cdf {
+  color: #0bcb75;
+}
+.text.data-v-a3704cdf {
+  width: 100%;
+  height: 140rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 2rpx solid #dedede;
+}
+.data.data-v-a3704cdf {
+  display: flex;
+  flex-direction: row;
+  height: 80rpx;
+}
+.data .num.data-v-a3704cdf,
+.data .unit.data-v-a3704cdf {
+  font-weight: 700;
+  font-family: "黑体", sans-serif;
+}
+.data .num.data-v-a3704cdf {
+  font-size: 60rpx;
+  letter-spacing: 6rpx;
+}
+.data .unit.data-v-a3704cdf {
+  height: 100%;
+  font-size: 32rpx;
+  line-height: 80rpx;
+}
+.account.data-v-a3704cdf {
+  color: #0bcb75;
+  font-size: 18rpx;
+  width: 60rpx;
+  background: #dcfef0;
+  border: 2rpx solid #0bcb75;
+  text-align: center;
+  margin-left: -30rpx;
+}
+.out-fence.data-v-a3704cdf {
+  width: 304rpx;
+  height: 100%;
+}
+.out-fence .num.data-v-a3704cdf,
+.out-fence .unit.data-v-a3704cdf {
+  color: #ffb21a;
+}
+.out-fence .account.data-v-a3704cdf {
+  color: #ffb21a;
+  background: #f3ecdb;
+  border: 2rpx solid #ffb21a;
+}
+.area.data-v-a3704cdf,
+.perimeter.data-v-a3704cdf {
+  width: 304rpx;
+  height: 80rpx;
+  color: #666;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  line-height: 80rpx;
+  font-size: 20rpx;
+}
+.area image.data-v-a3704cdf,
+.perimeter image.data-v-a3704cdf {
+  width: 20rpx;
+  height: 20rpx;
+  margin-right: 20rpx;
+}
+.cow-new.data-v-a3704cdf {
+  width: 690rpx;
+  height: 510rpx;
+  background: #fff;
+  margin: 0 auto;
+  border-radius: 20rpx;
+  position: absolute;
+  left: 50%;
+  top: 80%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+}
+.cow-new .cow-IMEI.data-v-a3704cdf {
+  width: 100%;
+  height: 136rpx;
+  display: flex;
+  align-items: center;
+}
+.cow-new .cow-IMEI image.data-v-a3704cdf {
+  width: 74rpx;
+  height: 74rpx;
+  margin: 0 32rpx;
+}
+.cow-new .cow-IMEI .IMEI-content.data-v-a3704cdf {
+  flex: 1;
+}
+.cow-new .cow-content.data-v-a3704cdf {
+  width: 100%;
+  height: 172rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+.cow-new .item.data-v-a3704cdf {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.cow-new .item label.data-v-a3704cdf {
+  margin-right: 10rpx;
+  margin-left: 56rpx;
+  text-align: justify;
+  text-align-last: justify;
+}
+.cow-new .shine.data-v-a3704cdf {
+  width: 629rpx;
+  height: 75rpx;
+  background: #fff;
+  color: #0bcb75;
+  border: 1rpx solid #0bcb75;
+  border-radius: 50rpx;
+  line-height: 75rpx;
+}
+.cow-new .nav.data-v-a3704cdf {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 20rpx;
+}
+.cow-new .nav button.data-v-a3704cdf {
+  width: 300rpx;
+  background: #0bcb75;
+  color: #fff;
+  height: 75rpx;
+  border-radius: 50rpx;
+  text-align: center;
+}
+.cow-range.data-v-a3704cdf {
+  width: 690rpx;
+  height: 140rpx;
+  background: #fff;
+  margin: 0 auto;
+  border-radius: 20rpx;
+  position: absolute;
+  left: 50%;
+  top: 90%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cow-range .cow-distance.data-v-a3704cdf {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
