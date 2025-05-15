@@ -6147,9 +6147,9 @@ function populateParameters(fromRes, toRes) {
     appVersion: "1.0.0",
     appVersionCode: "100",
     appLanguage: getAppLanguage(hostLanguage),
-    uniCompileVersion: "4.64",
-    uniCompilerVersion: "4.64",
-    uniRuntimeVersion: "4.64",
+    uniCompileVersion: "4.65",
+    uniCompilerVersion: "4.65",
+    uniRuntimeVersion: "4.65",
     uniPlatform: "mp-weixin",
     deviceBrand,
     deviceModel: model,
@@ -6298,9 +6298,9 @@ const getAppBaseInfo = {
       appLanguage: getAppLanguage(hostLanguage),
       isUniAppX: false,
       uniPlatform: "mp-weixin",
-      uniCompileVersion: "4.64",
-      uniCompilerVersion: "4.64",
-      uniRuntimeVersion: "4.64"
+      uniCompileVersion: "4.65",
+      uniCompilerVersion: "4.65",
+      uniRuntimeVersion: "4.65"
     };
     extend(toRes, parameters);
   }
@@ -7040,9 +7040,9 @@ function isConsoleWritable() {
   return isWritable;
 }
 function initRuntimeSocketService() {
-  const hosts = "192.168.141.187,127.0.0.1";
+  const hosts = "192.168.154.187,127.0.0.1";
   const port = "8090";
-  const id = "mp-weixin_iS35hh";
+  const id = "mp-weixin_Mm2W8Y";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();

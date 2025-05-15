@@ -3,7 +3,17 @@
     "pages/main/index",
     "pages/map/index",
     "pages/livestock/index",
-    "pages/manage/index"
+    "pages/manage/index",
+    "pages/manage/mating/mating-management",
+    "pages/manage/breeding/breeding-management",
+    "pages/manage/breeding/estrus/estrus",
+    "pages/manage/breeding/control/control",
+    "pages/manage/quarantine/vaccine-management",
+    "pages/manage/quarantine/quarantine-management",
+    "pages/manage/mating/new-mating",
+    "pages/manage/quarantine/new-vaccine",
+    "pages/manage/quarantine/new-quarantine",
+    "pages/manage/quarantine/select-livestock"
   ],
   "window": {
     "navigationBarTextStyle": "black",

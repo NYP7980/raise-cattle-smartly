@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "uv-keyboard-number": "../uv-keyboard-number/uv-keyboard-number",
+    "uv-keyboard-car": "../uv-keyboard-car/uv-keyboard-car",
+    "uv-popup": "../../../uv-popup/components/uv-popup/uv-popup"
+  }
+}

@@ -6,6 +6,16 @@ if (!Math) {
   "./pages/map/index.js";
   "./pages/livestock/index.js";
   "./pages/manage/index.js";
+  "./pages/manage/mating/mating-management.js";
+  "./pages/manage/breeding/breeding-management.js";
+  "./pages/manage/breeding/estrus/estrus.js";
+  "./pages/manage/breeding/control/control.js";
+  "./pages/manage/quarantine/vaccine-management.js";
+  "./pages/manage/quarantine/quarantine-management.js";
+  "./pages/manage/mating/new-mating.js";
+  "./pages/manage/quarantine/new-vaccine.js";
+  "./pages/manage/quarantine/new-quarantine.js";
+  "./pages/manage/quarantine/select-livestock.js";
 }
 const _sfc_main = {
   __name: "App",

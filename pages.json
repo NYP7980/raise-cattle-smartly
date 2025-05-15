@@ -24,7 +24,76 @@
 			"style": {
 				"navigationBarTitleText": " "
 			}
+		},
+		{
+			"path": "pages/manage/mating/mating-management",
+			"style": {
+				"navigationBarTitleText": " "
+			}
+		},
+		{
+			"path": "pages/manage/breeding/breeding-management",
+			"style": {
+				"navigationBarTitleText": " "
+			}
+		},
+		{
+			"path" : "pages/manage/breeding/estrus/estrus",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/breeding/control/control",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/quarantine/vaccine-management",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/quarantine/quarantine-management",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/mating/new-mating",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/quarantine/new-vaccine",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/quarantine/new-quarantine",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
+		},
+		{
+			"path" : "pages/manage/quarantine/select-livestock",
+			"style" : 
+			{
+				"navigationBarTitleText" : ""
+			}
 		}
+		
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",

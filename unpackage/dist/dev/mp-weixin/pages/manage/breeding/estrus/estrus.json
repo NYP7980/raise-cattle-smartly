@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "",
+  "usingComponents": {
+    "uv-keyboard": "../../../../uni_modules/uv-keyboard/components/uv-keyboard/uv-keyboard",
+    "hbxw-address-picker": "../../../../uni_modules/hbxw-address-picker/components/hbxw-address-picker/hbxw-address-picker",
+    "uni-icons": "../../../../uni_modules/uni-icons/components/uni-icons/uni-icons"
+  }
+}

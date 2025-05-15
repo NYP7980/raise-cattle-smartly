@@ -1,1 +1,1 @@
-<view class="main"> 管理 </view>
+<view class="main" bindtap="{{a}}" style="margin-top:150rpx"> 繁殖 </view><view class="main" bindtap="{{b}}"> 配种 </view><view class="main" bindtap="{{c}}"> 检疫 </view><view class="main" bindtap="{{d}}"> 疫苗 </view>
